@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.basdesignco.agent-file-tools/agent-file-tools",
+  "title": "Agent File Tools",
+  "description": "Create invoice PDFs, certificates and social PNGs, or merge, extract and transform files.",
+  "version": "1.2.0",
+  "websiteUrl": "https://agent-file-tools.basdesignco.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent-file-tools.basdesignco.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by a space and your private Agent File Tools key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

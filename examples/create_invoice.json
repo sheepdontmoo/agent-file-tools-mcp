@@ -1,0 +1,24 @@
+{
+  "template": "studio-invoice",
+  "accent": "#d7fe54",
+  "brand": "Forma Studio",
+  "client": "Morrow & Co.",
+  "number": "INV-026",
+  "issued": "12 Dec 2026",
+  "due": "11 Jan 2027",
+  "currency": "EUR",
+  "items": [
+    {
+      "description": "Brand direction",
+      "quantity": 1,
+      "unit_cents": 125000
+    },
+    {
+      "description": "Campaign artwork",
+      "quantity": 3,
+      "unit_cents": 18000
+    }
+  ],
+  "tax_percent": 0,
+  "note": "Bank transfer  /  Use the invoice number as reference"
+}
