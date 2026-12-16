@@ -1,5 +1,7 @@
 # Agent File Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sheepdontmoo-agent-file-tools-mcp-6004e1a4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sheepdontmoo-agent-file-tools-mcp-6004e1a4)
+
 Turn an order into a PDF invoice, a course completion into a certificate, or a blog title into a social PNG. You can also merge PDFs, extract text, resize images and convert files using the same remote MCP connection.
 
 [Get a free key](https://agent-file-tools.basdesignco.workers.dev/?utm_source=github) · [Try a template](https://agent-file-tools.basdesignco.workers.dev/templates?utm_source=github) · [n8n workflows](https://agent-file-tools.basdesignco.workers.dev/guides/n8n?utm_source=github)
